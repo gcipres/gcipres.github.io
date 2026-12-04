@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100vw;
+    height: 100vh;
+}
+
+.title-text {
+    padding-bottom: 10px;
+}
+
+.loading-container {
+    min-height: 100vh;
+    text-align: center;
+    display: grid;
+    place-content: center;
+    background-color: #181818;
+}
+
+.loading-container span {
+    color: #f9f9f9;
+    font-weight: bold;
+    font-size: 5rem;
+    animation: ghost 0.5s infinite;
+}
+
+@keyframes ghost {
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@media all and (max-width: 768px) { 
+    .loading-container span {
+        font-size: 3rem;
+    }
+}
+
+@media all and (max-width: 470px) { 
+    .loading-container span {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,72 @@
+#about {
+    padding-top: 10vh;
+    min-height: 50vh;
+    background: #181818;
+}
+
+#about a {
+    text-decoration: none;
+    color: #f4e542;
+}
+
+#about .card-about {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.3);
+    padding: 16px;
+    text-align: center;
+    background-color: #262626;
+    border-radius: 10px;
+}
+
+#about .about-text {
+    text-align: justify !important;
+    color: #c3c3c3;
+}
+
+#about .linkedin-page:hover {
+    color: #f4e542;
+    font-style: italic;
+}
+
+#about .title-text {
+    color: #f9f9f9;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+#about .title-text span {
+    color: #f4e542;
+}
+
+#about .btn-downloadresume {
+    display: inline-block;
+    color: #f4e542;
+    border: 1px solid #f4e542;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 20px;
+    margin-left: 50px;
+    animation: donwloadResumeBtn 1.5s infinite;
+    text-transform: uppercase;
+}
+
+#about .btn-downloadresume:hover {
+    color: #f4e542;
+    border: 1px solid #f4e542;
+    font-weight: bold;
+}
+
+@keyframes donwloadResumeBtn {
+    50% {
+        transform: translateX(-30px);
+    }
+}
+
+#about .experience-information {
+    color: #c3c3c3;
+    display: -webkit-box;
+    padding-left: 15px;
+}
+
+#about .experience-information .icon {
+    color: #f4e542;
+}

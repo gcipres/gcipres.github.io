@@ -1,0 +1,61 @@
+#games {
+    padding: 10vh 0;
+    background: #181818;
+}
+
+#games .title-text {
+    color: #f4e542;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+#games .title-text span {
+    color: #f9f9f9;
+}
+
+#games .game-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#games .play-btn {
+    padding: 10px 50px;
+    background: yellow;
+    border-radius: 10px;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#games .btn-googleplay {
+    background-image: url(../../images/googleplay_btn.png);
+    display: block;
+    height: 46px;
+    width: 153px;
+}
+
+#games .btn-huawei {
+    background-image: url(../../images/huaweiappgallery_btn.png);
+    display: block;
+    height: 46px;
+    width: 153px;
+}
+
+#games .btn-apple {
+    background-image: url(../../images/appstore_btn.png);
+    display: block;
+    height: 46px;
+    width: 153px;
+}
+
+@media all and (max-width: 576px) {
+    #games .play-btn {
+        margin: 7px 0;
+    }
+
+    #games .btn-googleplay {
+        transform: none;
+    }
+}
