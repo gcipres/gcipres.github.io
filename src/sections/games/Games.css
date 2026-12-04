@@ -31,6 +31,9 @@
 
 #games .btn-googleplay {
     background-image: url(../../images/googleplay_btn.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
     display: block;
     height: 46px;
     width: 153px;
