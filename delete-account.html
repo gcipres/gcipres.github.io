@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account and Data Deletion Request - IP Apps Lab</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #f9f9fb;
+        }
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        h1 {
+            color: #1a73e8;
+            font-size: 24px;
+            margin-top: 0;
+        }
+        h2 {
+            font-size: 18px;
+            margin-top: 25px;
+            color: #202124;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+        .policy-box {
+            background-color: #f1f3f4;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .policy-box ul {
+            margin: 8px 0 0 0;
+            padding-left: 20px;
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #d93025;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 25px;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background-color: #b31412;
+        }
+        .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #666;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Account and Data Deletion Request</h1>
+    <p>Developer: <strong>IP Apps Lab</strong></p>
+    <p>If you wish to delete your account and associated data from any of our applications published on Google Play, please complete the form below. We will process your request within <strong>7 business days</strong>.</p>
+
+    <div class="policy-box">
+        <strong>Data Deletion & Retention Policy:</strong>
+        <ul>
+            <li><strong>Deleted Data:</strong> Your user profile, email address, password, preferences, and saved progress will be permanently deleted from our servers.</li>
+            <li><strong>Retained Data:</strong> If you made in-app purchases, anonymized transaction records will be retained for <strong>90 days</strong> for legal and tax compliance purposes, after which they will be permanently erased.</li>
+            <li><strong>Direct Contact:</strong> You can also email us directly at <em>ipappslab@gmail.com</em>.</li>
+        </ul>
+    </div>
+
+    <h2>Deletion Request Form</h2>
+    <!-- Direct submission to your email via FormSubmit -->
+    <form action="https://formsubmit.co" method="POST">
+        
+        <!-- Hidden FormSubmit settings -->
+        <input type="hidden" name="_subject" value="New Account Deletion Request - Google Play">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <label for="app">Select Application *</label>
+        <input type="text" id="app" name="Application" placeholder="Please specify the application name to delete account" required>
+        <!-- <select id="app" name="Application" required>
+            <option value="" disabled selected>-- Choose an application --</option>
+            <option value="quotes">Quotes</option>
+            <option value="safemoney">Safe Money</option>
+            <option value="savings">Savings</option>
+        </select> -->
+
+        <label for="reason">Reason for Request *</label>
+        <input type="text" id="reason" name="Reason" placeholder="Please specify the reason for your deletion request" required>
+
+        <label for="user">Registered Email or Username *</label>
+        <input type="text" id="user" name="User_or_Email" placeholder="example@email.com" required>
+
+        <label for="comments">Additional Comments (optional)</label>
+        <textarea id="comments" name="Comments" rows="3" placeholder="Any extra details to help us locate your account..."></textarea>
+
+        <button type="submit">Submit Deletion Request</button>
+    </form>
+
+    <div class="footer">
+        &copy; 2026 IP Apps Lab. All rights reserved.
+    </div>
+</div>
+
+</body>
+</html>
