@@ -24,6 +24,14 @@ export function getMobileApps() {
                 description: "With Boxing Timer you can make workout round per round with a break with time configurable. \nTrain like a pro!",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.workouttimer',
                 icon: new URL('../images/mobileapps/boxingtimer.png', import.meta.url).href,
+                images: [
+                    new URL('../images/mobileapps/boxing timer/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/boxing timer/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/boxing timer/3.png', import.meta.url).href,
+                    new URL('../images/mobileapps/boxing timer/4.png', import.meta.url).href,
+                    new URL('../images/mobileapps/boxing timer/5.png', import.meta.url).href,
+                    new URL('../images/mobileapps/boxing timer/6.png', import.meta.url).href,
+                ],
                 category: 'Health',
                 stack: 'React Native, Expo'
             },
