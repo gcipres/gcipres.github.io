@@ -27,6 +27,146 @@
     animation: selected-app-enter 360ms ease-out both;
 }
 
+#mobile-apps .selected-app.has-images {
+    display: grid;
+    grid-template-columns: 140px minmax(220px, .9fr) minmax(0, 1.3fr);
+}
+
+#mobile-apps .mobile-app-gallery {
+    min-width: 0;
+    border-left: 1px solid #383838;
+    padding-left: 24px;
+}
+
+#mobile-apps .mobile-app-gallery.has-controls {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) 34px;
+    align-items: center;
+    gap: 8px;
+}
+
+#mobile-apps .mobile-app-carousel-images {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 12px;
+    min-width: 0;
+    overflow: hidden;
+}
+
+#mobile-apps .mobile-app-carousel-images.slide-forward {
+    animation: mobile-carousel-forward 260ms ease-out both;
+}
+
+#mobile-apps .mobile-app-carousel-images.slide-backward {
+    animation: mobile-carousel-backward 260ms ease-out both;
+}
+
+@keyframes mobile-carousel-forward {
+    from {
+        opacity: .55;
+        transform: translateX(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes mobile-carousel-backward {
+    from {
+        opacity: .55;
+        transform: translateX(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#mobile-apps .mobile-app-image-frame {
+    display: grid;
+    place-items: center;
+    flex: 1 1 150px;
+    min-width: min(150px, 100%);
+}
+
+#mobile-apps .mobile-app-image-frame img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+#mobile-apps .mobile-app-image-trigger {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+#mobile-apps .mobile-app-image-trigger:focus-visible {
+    outline: 2px solid #f4e542;
+    outline-offset: 3px;
+    border-radius: 10px;
+}
+
+#mobile-apps .mobile-app-gallery-control.responsive-only {
+    display: none;
+}
+
+#mobile-apps .mobile-app-gallery-control {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #f9f9f9;
+    cursor: pointer;
+    font-size: 2rem;
+    line-height: 1;
+    transition: color .2s ease, background-color .2s ease;
+}
+
+#mobile-apps .mobile-app-gallery-control:hover,
+#mobile-apps .mobile-app-gallery-control:focus-visible {
+    background: #292817;
+    color: #f4e542;
+    outline: none;
+}
+
+.mobile-app-image-modal .modal-content {
+    background-color: #1b1b1b;
+    color: #f9f9f9;
+}
+
+.mobile-app-image-modal .modal-header {
+    border-bottom-color: #383838;
+}
+
+.mobile-app-image-modal .btn-close {
+    filter: invert(1);
+}
+
+.mobile-app-image-modal .modal-body {
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+}
+
+.mobile-app-image-modal .modal-body img {
+    max-width: 100%;
+    max-height: calc(100vh - 160px);
+    object-fit: contain;
+}
+
 @keyframes selected-app-enter {
     from {
         opacity: 0;
@@ -41,7 +181,8 @@
 
 @media (prefers-reduced-motion: reduce) {
     #mobile-apps .selected-app,
-    #games .selected-app {
+    #games .selected-app,
+    #mobile-apps .mobile-app-carousel-images {
         animation: none;
     }
 }
@@ -142,6 +283,56 @@
     width: 153px;
 }
 
+@media all and (min-width: 577px) and (max-width: 1200px) {
+    #mobile-apps .selected-app.has-images {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    #mobile-apps .selected-app.has-images .selected-app-icon {
+        flex: 0 0 140px;
+        width: 140px;
+        height: 140px;
+    }
+
+    #mobile-apps .selected-app.has-images .selected-app-info {
+        flex: 1 1 0;
+        min-width: 200px;
+    }
+
+    #mobile-apps .mobile-app-gallery {
+        flex: 0 0 100%;
+        border-left: 0;
+        border-top: 1px solid #383838;
+        padding: 20px 0 0;
+    }
+
+    #mobile-apps .mobile-app-gallery.has-controls,
+    #mobile-apps .mobile-app-gallery.has-responsive-controls {
+        display: grid;
+        grid-template-columns: 34px minmax(0, 1fr) 34px;
+        align-items: center;
+        gap: 8px;
+    }
+
+    #mobile-apps .mobile-app-image-frame img {
+        height: min(360px, 42vw);
+    }
+}
+
+@media all and (min-width: 577px) and (max-width: 767px) {
+    #mobile-apps .mobile-app-gallery.has-three-or-more-images .responsive-only {
+        display: grid;
+    }
+
+    #mobile-apps .mobile-app-carousel-images .mobile-app-image-frame:nth-child(n + 3) {
+        display: none;
+    }
+}
+
 @media all and (max-width: 576px) {
     #mobile-apps .selected-app,
     #games .selected-app {
@@ -149,6 +340,16 @@
         gap: 20px;
         padding: 24px;
         text-align: center;
+    }
+
+    #mobile-apps .selected-app.has-images {
+        display: flex;
+        align-items: center;
+    }
+
+    #mobile-apps .selected-app.has-images .selected-app-info,
+    #mobile-apps .selected-app.has-images .mobile-app-gallery {
+        width: 100%;
     }
 
     #mobile-apps .selected-app-icon,
@@ -159,6 +360,31 @@
 
     #mobile-apps .app-store-buttons {
         justify-content: center;
+    }
+
+    #mobile-apps .mobile-app-gallery {
+        border-left: 0;
+        border-top: 1px solid #383838;
+        padding: 16px 0 0;
+    }
+
+    #mobile-apps .mobile-app-image-frame img {
+        height: 250px;
+    }
+
+    #mobile-apps .mobile-app-gallery.has-responsive-controls {
+        display: grid;
+        grid-template-columns: 34px minmax(0, 1fr) 34px;
+        align-items: center;
+        gap: 8px;
+    }
+
+    #mobile-apps .mobile-app-gallery .responsive-only {
+        display: grid;
+    }
+
+    #mobile-apps .mobile-app-carousel-images .mobile-app-image-frame:not(:first-child) {
+        display: none;
     }
 
     #mobile-apps .app-icon-list,

@@ -9,6 +9,12 @@ export function getMobileApps() {
                 // huawei: 'https://google.com',
                 // apple: 'https://google.com',
                 icon: new URL('../images/mobileapps/safemoney.png', import.meta.url).href,
+                images: [
+                    new URL('../images/mobileapps/safe money/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/safe money/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/safe money/3.png', import.meta.url).href,
+                    new URL('../images/mobileapps/safe money/4.png', import.meta.url).href,
+                ],
                 category: 'Finance',
                 stack: 'React Native, Expo, Firebase, Sqlite'
             },
@@ -53,6 +59,12 @@ export function getMobileApps() {
                 description: "With Quotes you can add your favorite quotes and keep them in one place. You can also share your quotes with your friends.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.quotes',
                 icon: new URL('../images/mobileapps/quotes.png', import.meta.url).href,
+                images: [
+                    new URL('../images/mobileapps/quotes/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/quotes/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/quotes/3.png', import.meta.url).href,
+                    new URL('../images/mobileapps/quotes/4.png', import.meta.url).href,
+                ],
                 category: 'Education',
                 stack: 'React Native, Expo, Firebase, Sqlite'
             },
