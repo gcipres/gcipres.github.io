@@ -13,6 +13,12 @@
     place-content: center;
 }
 
+#contact input::placeholder,
+#contact textarea::placeholder {
+    color: #787878;
+    opacity: 1;
+}
+
 #contact .title-text label {
     color: #f9f9f9;
     font-size: 3rem;
