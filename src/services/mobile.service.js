@@ -56,6 +56,9 @@ export function getMobileApps() {
                 description: "With Savings, meet your financial goals. Track, achieve, and thrive!",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.savings',
                 icon: new URL('../images/mobileapps/savings.png', import.meta.url).href,
+                images: [
+
+                ],
                 category: 'Finance',
                 stack: 'React Native, Expo'
             },
@@ -65,6 +68,9 @@ export function getMobileApps() {
                 description: "Do you want to know how much time you spend on social networks? How long do you spleep? How many kilometerrs do you run?.\nWith Activity Log keep track of your daily activities!",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.activitylog',
                 icon: new URL('../images/mobileapps/activitylog.png', import.meta.url).href,
+                images: [
+
+                ],
                 category: 'Productivity',
                 stack: 'React Native, Expo, Firebase, Sqlite'
             },
@@ -89,6 +95,9 @@ export function getMobileApps() {
                 description: "With Make It A Habit you can keep track of your habits so that you can easily fulfill them! It is scientifically proven that with 21 days you do an activity, it becomes a habit.\nWith Make It A Habit you can set reminders to your habits and thus keep a very simple control of your process.\nYou can also keep your goals and keep track of progress",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.makehabit',
                 icon: new URL('../images/mobileapps/makeitahabit.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Productivity',
                 stack: 'React Native, Expo, Firebase, Sqlite'
             },
@@ -98,6 +107,9 @@ export function getMobileApps() {
                 description: "Create your priority list and focus on completing it.\nWith Focus Day you can create a list of tasks for each day and you can complete each of them.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.focusday',
                 icon: new URL('../images/mobileapps/focus.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Productivity',
                 stack: 'React Native, Expo, Firebase, Sqlite'
             },
@@ -107,6 +119,9 @@ export function getMobileApps() {
                 description: "App to shake your device to roll the dice.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.rollthedice',
                 icon: new URL('../images/mobileapps/rollthedice.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Entertainment',
                 stack: 'React Native, Expo'
             },
@@ -116,6 +131,9 @@ export function getMobileApps() {
                 description: "Do you want and application simply to control the time of your meditation without so many options?.\nWhit Simple Meditation you have a configurable timer to set the time you want to meditate.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.simplemeditation',
                 icon: new URL('../images/mobileapps/simplemeditation.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Health',
                 stack: 'React Native, Expo, Firebase'
             },
@@ -125,6 +143,9 @@ export function getMobileApps() {
                 description: "Simple chronometer/timer with black background and big numbers",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.darkchronometer',
                 icon: new URL('../images/mobileapps/darkchronometer.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Productivity',
                 stack: 'React Native, Expo'
             },
@@ -134,6 +155,9 @@ export function getMobileApps() {
                 description: 'Never leave your projects unfinished, registered and keep track of your projects.\nWith Progress you can register your projects and goals keeping track of your progress',
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.progress',
                 icon: new URL('../images/mobileapps/progress.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Productivity',
                 stack: 'React Native, Expo, Firebase'
             },
@@ -143,6 +167,9 @@ export function getMobileApps() {
                 description: "Is it impossible for you to remember all your pending tasks?.\nSimplet Todo List is the solution, register your entire to-do list and don't forget to do any task",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.simpletodolist',
                 icon: new URL('../images/mobileapps/simpletodolist.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Productivity',
                 stack: 'React Native, Expo, Firebase'
             },
@@ -152,6 +179,9 @@ export function getMobileApps() {
                 description: "Do you want to have a summary of your books but don't want to scratch them? With Book Summary, underline your books digitally and keep them as new!.\nYou can take a photo of the page you want to underline or if it is a e-book take a capture and underline in Book Summary to have all the summary of your books in one place.\nYou will also have the option to share your summaries.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.summarybook',
                 icon: new URL('../images/mobileapps/booksummary.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Utilities',
                 stack: 'React Native, Expo, Firebase'
             },
@@ -161,6 +191,9 @@ export function getMobileApps() {
                 description: "Are you a freelancer and need help to calculate the cost of a project?.\nWith \"What is the cost?\" you can calculate the cost per hour and create tasks to calculate the total cost of the project.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.whatsthecost',
                 icon: new URL('../images/mobileapps/whatsthecost.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Finance',
                 stack: 'React Native, Expo, Firebase'
             },
@@ -170,6 +203,9 @@ export function getMobileApps() {
                 description: "Add your calendars in an easy and simple way. Don't forget any dates on your homework, tests and events!",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.schoodle',
                 icon: new URL('../images/mobileapps/schoodle.png', import.meta.url).href,
+                images: [
+                    
+                ],
                 category: 'Productivity',
                 stack: 'Ionic, Expo, Firebase'
             }
