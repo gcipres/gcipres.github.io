@@ -69,7 +69,11 @@ export function getMobileApps() {
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.activitylog',
                 icon: new URL('../images/mobileapps/activitylog.png', import.meta.url).href,
                 images: [
-
+                    new URL('../images/mobileapps/activitylog/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/activitylog/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/activitylog/3.png', import.meta.url).href,
+                    new URL('../images/mobileapps/activitylog/4.png', import.meta.url).href,
+                    new URL('../images/mobileapps/activitylog/5.png', import.meta.url).href,
                 ],
                 category: 'Productivity',
                 stack: 'React Native, Expo, Firebase, Sqlite'
@@ -204,7 +208,7 @@ export function getMobileApps() {
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.schoodle',
                 icon: new URL('../images/mobileapps/schoodle.png', import.meta.url).href,
                 images: [
-                    
+
                 ],
                 category: 'Productivity',
                 stack: 'Ionic, Expo, Firebase'
