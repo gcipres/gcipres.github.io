@@ -41,6 +41,13 @@ export function getMobileApps() {
                 description: "Prioritize tasks easily with a simple and clean Eisenhower Matrix tool.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.eisenhower',
                 icon: new URL('../images/mobileapps/eisenhower.png', import.meta.url).href,
+                images: [
+                    new URL('../images/mobileapps/eisenhower matrix/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/eisenhower matrix/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/eisenhower matrix/3.png', import.meta.url).href,
+                    new URL('../images/mobileapps/eisenhower matrix/4.png', import.meta.url).href,
+                    new URL('../images/mobileapps/eisenhower matrix/5.png', import.meta.url).href,
+                ],
                 category: 'Productivity', // Completa el stack si hace falta
             },
             {
