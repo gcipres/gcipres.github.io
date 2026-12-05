@@ -57,7 +57,9 @@ export function getMobileApps() {
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.savings',
                 icon: new URL('../images/mobileapps/savings.png', import.meta.url).href,
                 images: [
-
+                    new URL('../images/mobileapps/savings/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/savings/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/savings/3.png', import.meta.url).href,
                 ],
                 category: 'Finance',
                 stack: 'React Native, Expo'
