@@ -102,7 +102,13 @@ export function getMobileApps() {
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.makehabit',
                 icon: new URL('../images/mobileapps/makeitahabit.jpg', import.meta.url).href,
                 images: [
-                    
+                    new URL('../images/mobileapps/make it a habit/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/make it a habit/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/make it a habit/3.png', import.meta.url).href,
+                    new URL('../images/mobileapps/make it a habit/4.png', import.meta.url).href,
+                    new URL('../images/mobileapps/make it a habit/5.png', import.meta.url).href,
+                    new URL('../images/mobileapps/make it a habit/6.png', import.meta.url).href,
+                    new URL('../images/mobileapps/make it a habit/7.png', import.meta.url).href,
                 ],
                 category: 'Productivity',
                 stack: 'React Native, Expo, Firebase, Sqlite'
