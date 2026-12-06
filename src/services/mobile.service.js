@@ -114,7 +114,9 @@ export function getMobileApps() {
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.focusday',
                 icon: new URL('../images/mobileapps/focus.png', import.meta.url).href,
                 images: [
-                    
+                    new URL('../images/mobileapps/focus day/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/focus day/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/focus day/3.png', import.meta.url).href,
                 ],
                 category: 'Productivity',
                 stack: 'React Native, Expo, Firebase, Sqlite'
