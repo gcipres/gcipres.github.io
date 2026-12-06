@@ -100,7 +100,7 @@ export function getMobileApps() {
                 name: 'Make It A Habit',
                 description: "With Make It A Habit you can keep track of your habits so that you can easily fulfill them! It is scientifically proven that with 21 days you do an activity, it becomes a habit.\nWith Make It A Habit you can set reminders to your habits and thus keep a very simple control of your process.\nYou can also keep your goals and keep track of progress",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.makehabit',
-                icon: new URL('../images/mobileapps/makeitahabit.png', import.meta.url).href,
+                icon: new URL('../images/mobileapps/makeitahabit.jpg', import.meta.url).href,
                 images: [
                     
                 ],
