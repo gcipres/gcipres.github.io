@@ -134,7 +134,10 @@ export function getMobileApps() {
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.rollthedice',
                 icon: new URL('../images/mobileapps/rollthedice.png', import.meta.url).href,
                 images: [
-                    
+                    new URL('../images/mobileapps/roll the dice/1.webp', import.meta.url).href,
+                    new URL('../images/mobileapps/roll the dice/2.webp', import.meta.url).href,
+                    new URL('../images/mobileapps/roll the dice/3.webp', import.meta.url).href,
+                    new URL('../images/mobileapps/roll the dice/4.webp', import.meta.url).href,
                 ],
                 category: 'Entertainment',
                 stack: 'React Native, Expo'
