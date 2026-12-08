@@ -21,7 +21,7 @@ export function getMobileApps() {
             {
                 id: 2,
                 name: 'Boxing Timer',
-                description: "With Boxing Timer you can make workout round per round with a break with time configurable. \nTrain like a pro!",
+                description: "Level up your workouts with the ultimate round and interval timer!\nPerfect for boxing, CrossFit, HIIT, Tabata, MMA, and any time-based training. Whether you’re in the gym or at home, this app keeps your sessions focused and on track.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.workouttimer',
                 icon: new URL('../images/mobileapps/boxingtimer.png', import.meta.url).href,
                 images: [
@@ -38,7 +38,7 @@ export function getMobileApps() {
             {
                 id: 3,
                 name: 'Eisenhower Matrix',
-                description: "Prioritize tasks easily with a simple and clean Eisenhower Matrix tool.",
+                description: "Organize your time and reduce stress with Eisenhower Matrix - Tasks, a minimalist, distraction-free app based on the famous productivity method. Sort your to-dos into four quadrants by urgency and importance to know what to do now, schedule, delegate, or delete. Ideal for professionals, students, and busy people, it lets you manage tasks in seconds with no account required. Download it today, focus on what truly matters, and take control of your day.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.eisenhower',
                 icon: new URL('../images/mobileapps/eisenhower.png', import.meta.url).href,
                 images: [
@@ -53,7 +53,7 @@ export function getMobileApps() {
             {
                 id: 4,
                 name: 'Savings',
-                description: "With Savings, meet your financial goals. Track, achieve, and thrive!",
+                description: "Achieve your financial goals effortlessly! Our app allows you to easily record and track your financial objectives without the need to register. Set your goals, monitor your progress, and attain financial freedom with this intuitive tool.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.savings',
                 icon: new URL('../images/mobileapps/savings.png', import.meta.url).href,
                 images: [
@@ -83,7 +83,7 @@ export function getMobileApps() {
             {
                 id: 6,
                 name: 'Quotes',
-                description: "With Quotes you can add your favorite quotes and keep them in one place. You can also share your quotes with your friends.",
+                description: "Save everything that inspires you in one place with Quotes, your personal vault to capture, organize, and relive favorite book highlights, reflections, and famous quotes with complete privacy. Designed for avid readers, students, and word lovers, this app lets you quickly build your own library of wisdom in a clean, distraction-free space so you never lose track of the ideas that matter most to you.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.quotes',
                 icon: new URL('../images/mobileapps/quotes.png', import.meta.url).href,
                 images: [
@@ -116,7 +116,7 @@ export function getMobileApps() {
             {
                 id: 8,
                 name: 'Focus Day',
-                description: "Create your priority list and focus on completing it.\nWith Focus Day you can create a list of tasks for each day and you can complete each of them.",
+                description: "Welcome to our daily focus app! With our app, you can establish a routine of daily activities and keep a record of your completed tasks in the last 30 days.\nFocus on your daily tasks and optimize your time effectively. Our app helps you organize your daily activities and allows you to mark them as completed for clear and visual tracking.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.focusday',
                 icon: new URL('../images/mobileapps/focus.png', import.meta.url).href,
                 images: [
@@ -130,7 +130,7 @@ export function getMobileApps() {
             {
                 id: 9,
                 name: 'SoloNote',
-                description: "App for simple todo-list with one note only.",
+                description: "Tired of note-taking apps cluttered with endless menus and features you never use? Meet SoloNote, the minimalist to-do list and quick notes app built for pure simplicity. Open it and start typing your tasks right away on a single, distraction-free screen—no accounts, boards, or tags required. Jot down what you need today, check it off, and move on.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.solonote',
                 icon: new URL('../images/mobileapps/solonote.png', import.meta.url).href,
                 images: [
@@ -145,7 +145,7 @@ export function getMobileApps() {
             {
                 id: 10,
                 name: 'Roll The Dice',
-                description: "App to shake your device to roll the dice.",
+                description: "The simplest and most elegant dice app you'll find! Say goodbye to distractions and hello to minimalist design.\nRolling dice has never been this easy. This app is designed to be your perfect companion for any board game, RPG session, or any situation where you need to roll a die. With a single tap on the screen, you'll get a quick and fair result.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.rollthedice',
                 icon: new URL('../images/mobileapps/rollthedice.png', import.meta.url).href,
                 images: [
