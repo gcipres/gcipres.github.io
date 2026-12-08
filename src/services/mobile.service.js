@@ -129,6 +129,21 @@ export function getMobileApps() {
             },
             {
                 id: 9,
+                name: 'SoloNote',
+                description: "App for simple todo-list with one note only.",
+                google: 'https://play.google.com/store/apps/details?id=com.ipappslab.solonote',
+                icon: new URL('../images/mobileapps/solonote.png', import.meta.url).href,
+                images: [
+                    new URL('../images/mobileapps/solonote/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/solonote/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/solonote/3.png', import.meta.url).href,
+                    new URL('../images/mobileapps/solonote/4.png', import.meta.url).href,
+                ],
+                category: 'Productivity',
+                stack: 'React Native, Expo, Revenuecat'
+            },
+            {
+                id: 10,
                 name: 'Roll The Dice',
                 description: "App to shake your device to roll the dice.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.rollthedice',
@@ -143,7 +158,7 @@ export function getMobileApps() {
                 stack: 'React Native, Expo'
             },
             {
-                id: 10,
+                id: 11,
                 name: 'Simple Meditation',
                 description: "Do you want and application simply to control the time of your meditation without so many options?.\nWhit Simple Meditation you have a configurable timer to set the time you want to meditate.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.simplemeditation',
@@ -155,7 +170,7 @@ export function getMobileApps() {
                 stack: 'React Native, Expo, Firebase'
             },
             {
-                id: 11,
+                id: 12,
                 name: 'Dark Chronometer',
                 description: "Simple chronometer/timer with black background and big numbers",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.darkchronometer',
@@ -167,7 +182,7 @@ export function getMobileApps() {
                 stack: 'React Native, Expo'
             },
             {
-                id: 12,
+                id: 13,
                 name: 'Progress',
                 description: 'Never leave your projects unfinished, registered and keep track of your projects.\nWith Progress you can register your projects and goals keeping track of your progress',
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.progress',
@@ -179,7 +194,7 @@ export function getMobileApps() {
                 stack: 'React Native, Expo, Firebase'
             },
             {
-                id: 13,
+                id: 14,
                 name: 'Simple To Do List',
                 description: "Is it impossible for you to remember all your pending tasks?.\nSimplet Todo List is the solution, register your entire to-do list and don't forget to do any task",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.simpletodolist',
@@ -191,7 +206,7 @@ export function getMobileApps() {
                 stack: 'React Native, Expo, Firebase'
             },
             {
-                id: 14,
+                id: 15,
                 name: 'Book Summary',
                 description: "Do you want to have a summary of your books but don't want to scratch them? With Book Summary, underline your books digitally and keep them as new!.\nYou can take a photo of the page you want to underline or if it is a e-book take a capture and underline in Book Summary to have all the summary of your books in one place.\nYou will also have the option to share your summaries.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.summarybook',
@@ -203,7 +218,7 @@ export function getMobileApps() {
                 stack: 'React Native, Expo, Firebase'
             },
             {
-                id: 15,
+                id: 16,
                 name: "What's the cost?",
                 description: "Are you a freelancer and need help to calculate the cost of a project?.\nWith \"What is the cost?\" you can calculate the cost per hour and create tasks to calculate the total cost of the project.",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.whatsthecost',
@@ -215,7 +230,7 @@ export function getMobileApps() {
                 stack: 'React Native, Expo, Firebase'
             },
             {
-                id: 16,
+                id: 17,
                 name: 'Schoodle',
                 description: "Add your calendars in an easy and simple way. Don't forget any dates on your homework, tests and events!",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.schoodle',
