@@ -109,6 +109,7 @@ export function getMobileApps() {
                     new URL('../images/mobileapps/make it a habit/5.png', import.meta.url).href,
                     new URL('../images/mobileapps/make it a habit/6.png', import.meta.url).href,
                     new URL('../images/mobileapps/make it a habit/7.png', import.meta.url).href,
+                    new URL('../images/mobileapps/make it a habit/8.png', import.meta.url).href,
                 ],
                 category: 'Productivity',
                 stack: 'React Native, Expo, Firebase, Sqlite'
