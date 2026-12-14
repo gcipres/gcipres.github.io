@@ -47,6 +47,7 @@ export function getMobileApps() {
                     new URL('../images/mobileapps/eisenhower matrix/3.png', import.meta.url).href,
                     new URL('../images/mobileapps/eisenhower matrix/4.png', import.meta.url).href,
                     new URL('../images/mobileapps/eisenhower matrix/5.png', import.meta.url).href,
+                    new URL('../images/mobileapps/eisenhower matrix/6.png', import.meta.url).href,
                 ],
                 category: 'Productivity', // Completa el stack si hace falta
             },
