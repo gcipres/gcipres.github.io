@@ -198,15 +198,16 @@ export function getMobileApps() {
             },
             {
                 id: 14,
-                name: 'Simple To Do List',
-                description: "Is it impossible for you to remember all your pending tasks?.\nSimplet Todo List is the solution, register your entire to-do list and don't forget to do any task",
-                google: 'https://play.google.com/store/apps/details?id=com.ipappslab.simpletodolist',
-                icon: new URL('../images/mobileapps/simpletodolist.png', import.meta.url).href,
+                name: 'Quiz Primaria',
+                description: 'Master Mexican elementary school while playing! Our app includes all 6 grade levels and every official subject. Pick your grade, choose a subject, and train your knowledge with fun 10-question quizzes. Ideal for reviewing topics, preparing for exams, and learning in an easy, dynamic way. Download today and test your mind!',
+                google: 'https://play.google.com/store/apps/details?id=com.ipappslab.quizzprimaria',
+                icon: new URL('../images/mobileapps/quizprimaria.png', import.meta.url).href,
                 images: [
-                    
-                ],
-                category: 'Productivity',
-                stack: 'React Native, Expo, Firebase'
+                    new URL('../images/mobileapps/quiz primaria/1.png', import.meta.url).href,
+                    new URL('../images/mobileapps/quiz primaria/2.png', import.meta.url).href,
+                    new URL('../images/mobileapps/quiz primaria/3.png', import.meta.url).href,    
+                    new URL('../images/mobileapps/quiz primaria/4.png', import.meta.url).href,
+                ]
             },
             {
                 id: 15,
@@ -234,6 +235,18 @@ export function getMobileApps() {
             },
             {
                 id: 17,
+                name: 'Simple To Do List',
+                description: "Is it impossible for you to remember all your pending tasks?.\nSimplet Todo List is the solution, register your entire to-do list and don't forget to do any task",
+                google: 'https://play.google.com/store/apps/details?id=com.ipappslab.simpletodolist',
+                icon: new URL('../images/mobileapps/simpletodolist.png', import.meta.url).href,
+                images: [
+                    
+                ],
+                category: 'Productivity',
+                stack: 'React Native, Expo, Firebase'
+            },
+            {
+                id: 18,
                 name: 'Schoodle',
                 description: "Add your calendars in an easy and simple way. Don't forget any dates on your homework, tests and events!",
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.schoodle',
@@ -244,19 +257,6 @@ export function getMobileApps() {
                 category: 'Productivity',
                 stack: 'Ionic, Expo, Firebase'
             },
-            {
-                id: 18,
-                name: 'Quiz Primaria',
-                description: 'Master Mexican elementary school while playing! Our app includes all 6 grade levels and every official subject. Pick your grade, choose a subject, and train your knowledge with fun 10-question quizzes. Ideal for reviewing topics, preparing for exams, and learning in an easy, dynamic way. Download today and test your mind!',
-                google: 'https://play.google.com/store/apps/details?id=com.ipappslab.quizzprimaria',
-                icon: new URL('../images/mobileapps/quizprimaria.png', import.meta.url).href,
-                images: [
-                    new URL('../images/mobileapps/quiz primaria/1.png', import.meta.url).href,
-                    new URL('../images/mobileapps/quiz primaria/2.png', import.meta.url).href,
-                    new URL('../images/mobileapps/quiz primaria/3.png', import.meta.url).href,    
-                    new URL('../images/mobileapps/quiz primaria/4.png', import.meta.url).href,
-                ]
-            }
         ]);
     });
 }
