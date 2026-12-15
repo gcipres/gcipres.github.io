@@ -3,6 +3,21 @@ export function getWebApps() {
         resolve([
             {
                 id: 1,
+                name: "iPapps App Manager",
+                description: "apps App Manager is a modern, centralized management platform for mobile applications (Android and iOS). Designed as a powerful and sleek SaaS dashboard, it allows developers and creators to monitor key performance metrics, monetization, ad revenue (AdMob), and subscriptions (RevenueCat), as well as the overall status of their app portfolio in one place.",
+                url: 'https://app-manager-demo.netlify.app/',
+                images: [
+                    new URL("../images/webapps/app-manager/01.png", import.meta.url).href,
+                    new URL("../images/webapps/app-manager/02.png", import.meta.url).href,
+                    new URL("../images/webapps/app-manager/03.png", import.meta.url).href,
+                    new URL("../images/webapps/app-manager/04.png", import.meta.url).href,
+                    new URL("../images/webapps/app-manager/05.png", import.meta.url).href,
+                    new URL("../images/webapps/app-manager/06.png", import.meta.url).href,
+                ],
+                demo: true
+            },
+            {
+                id: 2,
                 name: "Hi Doctor",
                 description: "Application for the management and control of patient appointments. \nTake control of your appointments and information about your patients.\nRecord appointments, patients, medications, and more in one place.",
                 url: 'https://hidoctor-demo.netlify.app/',
@@ -15,7 +30,7 @@ export function getWebApps() {
                 demo: true
             },
             {
-                id: 2,
+                id: 3,
                 name: "Project Management for Freelancers",
                 description: "Project management system to help freelancers to show projects, tasks and clients.",
                 url: "https://project-management-freelancers-demo.netlify.app/",
@@ -30,7 +45,7 @@ export function getWebApps() {
                 demo: true
             },
             {
-                id: 3,
+                id: 4,
                 name: 'Manicomio Shop',
                 description: "Manicomio shop is an urban clothing shop with main products such as t-shirts, snapbacks, sweatshirts, beanies, key chains, badge holders and more.\nI was develop a website with option to add items in cart and make electronic payments.",
                 url: 'https://manicomioshop-demo.netlify.app/',
@@ -46,7 +61,7 @@ export function getWebApps() {
                 demo: true
             },
             {
-                id: 4,
+                id: 5,
                 name: 'Whiteboard',
                 description: 'Simple whiteboard to draw immediately, without login and without register.', 
                 url: 'http://whiteboard-ipapps.netlify.app/',
@@ -58,7 +73,7 @@ export function getWebApps() {
                 demo: false
             },
             {
-                id: 5,
+                id: 6,
                 name: 'Math Solver Draw',
                 description: 'Cards with addition and subtraction operations for children.', 
                 url: 'http://math-solver-draw.netlify.app/',
@@ -70,7 +85,7 @@ export function getWebApps() {
                 demo: false
             },
             {
-                id: 6,
+                id: 7,
                 name: 'Restaurant',
                 description: "Demo website for restaurants with background video at the top of the page, scroll animation, image animation and more.\nTo see the finished site please click in the button below.",
                 url: 'https://gcipres-restaurant-demo.netlify.app/',
@@ -83,7 +98,7 @@ export function getWebApps() {
                 ],
                 demo: true
             }, {
-                id: 7,
+                id: 8,
                 name: 'Gym',
                 description: 'Demo website for gym bussiness with scroll animation, lessons info, trainers info and pricing infor. \nTo see the finished site please click in the button below.',
                 url: 'https://gym-demo.netlify.app/',
@@ -96,7 +111,7 @@ export function getWebApps() {
                 ],
                 demo: true
             }, {
-                id: 8,
+                id: 9,
                 name: 'Travel Mexico',
                 description: 'Demo website for all states of Mexico Republic. \nTo see the finished site please click in the button below.',
                 url: 'https://travel-mexico-demo.netlify.app/',
@@ -108,7 +123,7 @@ export function getWebApps() {
                 ],
                 demo: true
             }, {
-                id: 9,
+                id: 10,
                 name: 'Tattoo Shop',
                 description: 'Tattoo Shop demo website with home, about, out team and contact section.', 
                 url: 'http://tattooshop-demo.netlify.app/',
