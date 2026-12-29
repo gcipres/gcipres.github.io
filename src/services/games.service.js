@@ -24,18 +24,18 @@ export function getGames() {
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.dragonmathbattle'
             },{
                 id: 4,
-                name: 'Up',
-                description: 'Help the ball to up as high as possible and avoid the obstacles.',
-                url: `${import.meta.env.BASE_URL}games/up`,
-                icon: new URL('../images/games/up.png', import.meta.url).href,
-                google: 'https://play.google.com/store/apps/details?id=com.ipappslab.up',
-            },{
-                id: 5,
                 name: 'Hangman',
                 description: 'The classic hangman game.',
                 url: `${import.meta.env.BASE_URL}games/hangman`,
                 icon: new URL('../images/games/hangman.png', import.meta.url).href,
                 google: 'https://play.google.com/store/apps/details?id=com.ipappslab.hangman'
+            },{
+                id: 5,
+                name: 'Up',
+                description: 'Help the ball to up as high as possible and avoid the obstacles.',
+                url: `${import.meta.env.BASE_URL}games/up`,
+                icon: new URL('../images/games/up.png', import.meta.url).href,
+                google: 'https://play.google.com/store/apps/details?id=com.ipappslab.up',
             },{
                 id: 6,
                 name: 'Block Stack 2D',
