@@ -60,7 +60,7 @@ export default function About() {
                                 <FontAwesomeIcon icon={faGamepad} className="icon" />
                             </div>
                             <div className="col-11">
-                                <p className="">9 mobile games in google play</p>
+                                <p className="">11 mobile games in google play</p>
                             </div>
                         </div>
                         <div className="row experience-information">
